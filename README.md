@@ -103,6 +103,7 @@ sudo apt install -y docker-ce docker-ce-cli \
 Add your user to the Docker group:
 
 ```bash
+sudo groupadd docker
 sudo usermod -aG docker $(whoami)
 newgrp docker
 ```
